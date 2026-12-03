@@ -1,0 +1,12 @@
+Manche,N°,Niveau,Question,A,B,C,D,Bonne réponse,Anecdote à raconter,Source(s),Statut,Proposée par,Commentaires
+"1. 🌍 Tour du monde, ou presque",1,Facile,Quelle est la capitale de l'Australie ?,Sydney,Canberra,Melbourne,Kangourouville,B,"Piège classique : Sydney est la plus grande ville, mais pas la capitale.",https://fr.wikipedia.org/wiki/Canberra,Validée,Alex,
+"1. 🌍 Tour du monde, ou presque",2,Moyen,Quel est le plus long fleuve de France ?,La Seine,Le Rhône,La Loire,"« La Garonne, té ! »",C,"Plus de 1 000 km, de l'Ardèche à l'Atlantique.",https://fr.wikipedia.org/wiki/Loire_(fleuve),Validée,Sam,
+"1. 🌍 Tour du monde, ou presque",3,Difficile,Dans quel pays se trouve la ville de Tombouctou ?,Mali,Niger,Mauritanie,"Au bout du monde, évidemment",A,,,Proposée,Alex,Pas encore validée : ne doit pas être importée
+2. 🐾 Petites bêtes,1,Facile,Combien de pattes a une araignée ?,6,8,10,"Ça dépend de son humeur, « comme les participant·es »",B,"Les insectes en ont 6, les araignées 8 : ce ne sont pas des insectes !",,Validée,Sam,
+2. 🐾 Petites bêtes,2,Moyen,Quel animal dort debout ?,Le cheval,Le chat,Le hérisson,Le ou la stagiaire du lundi matin,A,Il peut aussi se coucher pour le sommeil profond.,,Validée,Alex,"Proposition D longue, pour tester l'affichage sur 4 lignes ou en grille 2×2"
+2. 🐾 Petites bêtes,3,Difficile,Combien de cœurs a une pieuvre ?,1,2,3,"Aucun, elle est sans cœur",C,"Deux cœurs pour les branchies, un pour le reste du corps.",https://fr.wikipedia.org/wiki/Octopoda,Rejetée,Sam,Ligne rejetée : ne doit pas être importée
+,,,,,,,,,,,,,
+3. 🔥 La finale qui pique,1,Moyen,En quelle année a-t-on marché sur la Lune pour la première fois ?,1965,1969,1972,"2001, « l'Odyssée de l'espace »",B,"Mission Apollo 11, le 21 juillet 1969 (heure française).",https://fr.wikipedia.org/wiki/Apollo_11,Validée,Alex,Finale : +2 / −1 / ardoise blanche 0
+3. 🔥 La finale qui pique,2,Difficile,Quel élément chimique a pour symbole « W » ?,Le tungstène,L'or,Le vanadium,Le Wi-Fi,A,"W vient de wolfram, l'autre nom du tungstène.",,Validée,Sam,
+➕ Départage,1,Difficile,"Quelle est la hauteur de la tour Eiffel, en mètres ?",,,,,,Réponse : 330 m (antennes comprises).,https://fr.wikipedia.org/wiki/Tour_Eiffel,Validée,Sam,Réponse chiffrée : la plus proche gagne
+➕ Départage,2,Difficile,Combien de marches compte la tour Eiffel jusqu'au sommet ?,,,,,,Réponse : 1 665 marches.,https://fr.wikipedia.org/wiki/Tour_Eiffel,Validée,Alex,"En réserve, si nouvelle égalité"

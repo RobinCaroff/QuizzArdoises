@@ -1,0 +1,19 @@
+# Dépendances et builds
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Système et éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets et réglages locaux
+.env*
+.claude/settings.local.json
+
+# Contenu réel des quizz (jamais versionné)
+private/
+*.local.csv

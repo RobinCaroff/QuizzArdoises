@@ -12,7 +12,7 @@ coverage/
 
 # Secrets et réglages locaux
 .env*
-.claude/settings.local.json
+.claude/
 
 # Contenu réel des quizz (jamais versionné)
 private/

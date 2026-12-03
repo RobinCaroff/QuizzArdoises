@@ -14,11 +14,10 @@ L'application remplace un diaporama : elle affiche les questions sur un vidéopr
 Elle doit pouvoir servir à **n'importe quel quizz du même type** : soirée d'association, fête de quartier, anniversaire, séminaire. Il suffit de changer le fichier de contenu et quelques réglages (titre, couleurs, manches).
 
 ### Première utilisation (cas réel qui sert de référence)
-- Soirée de Noël d'une association locale, **vendredi 18 décembre 2026**, dans une salle municipale.
+- Soirée de Noël d'une association locale.
 - Environ 30 questions en 5 manches, plus 2 questions de départage (la 2ᵉ en réserve). Finale avec barème spécial : +2 / −1 / ardoise blanche 0. Durée d'environ 45 minutes.
-- 6 à 10 équipes de 4 à 6 personnes, dont des enfants.
+- 6 à 10 équipes de 4 à 6 personnes.
 - Un duo d'animateur·ices, **sans arbitre** : la personne en régie, sur le portable, pilote le déroulé **et** compte les points.
-- **Échéances** : décision go / no-go le **11/12/2026** (l'application est-elle utilisable ?) et répétition en conditions réelles le **16/12/2026**. Si l'application n'est pas prête, un PDF sert de solution de secours. L'application ne doit donc jamais être le seul moyen de faire le quizz.
 
 ---
 
